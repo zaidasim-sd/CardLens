@@ -28,6 +28,9 @@
 .landing-secondary:hover { background: #f8faff; border-color: #cbd7ed; }
 .hero-assurance { display: flex; align-items: center; justify-content: center; gap: 7px; color: #65738a; font-size: 10px; }
 .landing-content { max-width: 1280px; margin: auto; padding: 0 18px; }
+.landing-video-section { width: min(1050px, calc(100% - 36px)); margin: 0 auto 28px; }
+.landing-video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid #dbe9ee; border-radius: 18px; background: #f5fafc; box-shadow: 0 12px 38px #143b500b; }
+.landing-video { display: block; width: 100%; height: 100%; object-fit: contain; background: #f5fafc; }
 .workflow-panel { border: 1px solid var(--border); border-radius: 20px; padding: 25px 18px 18px; background: linear-gradient(180deg, #fff, #fafbfd); box-shadow: 0 12px 45px #1d355308, 0 1px 3px #1d355305; scroll-margin-top: 25px; }
 .workflow-toolbar { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
 .workflow-eyebrow { display: flex; align-items: center; gap: 7px; font-size: 8px; font-weight: 600; letter-spacing: 1.45px; color: #6c7a92; }
@@ -470,6 +473,8 @@
 @keyframes workspace-breathe{0%,100%{opacity:.5}50%{opacity:1}}
 @keyframes workspace-row-in{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:767px){
+ .landing-video-section { width: calc(100% - 32px); margin-bottom: 20px; }
+ .landing-video-frame { aspect-ratio: 16 / 9; border-radius: 13px; }
  .workflow-workspace{padding:20px 16px}
  .workspace-intro{margin-bottom:18px;gap:10px;align-items:flex-start}
  .workspace-intro h2{font-size:16px;line-height:1.5;max-width:230px}
