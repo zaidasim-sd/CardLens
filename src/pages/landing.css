@@ -31,6 +31,8 @@
 .landing-video-section { width: min(1050px, calc(100% - 36px)); margin: 0 auto 28px; }
 .landing-video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid #dbe9ee; border-radius: 18px; background: #f5fafc; box-shadow: 0 12px 38px #143b500b; }
 .landing-video { display: block; width: 100%; height: 100%; object-fit: contain; background: #f5fafc; }
+.dark .landing-video-frame { border-color: transparent; background: #071923; box-shadow: 0 12px 38px #0005; }
+.dark .landing-video { background: #071923; }
 .workflow-panel { border: 1px solid var(--border); border-radius: 20px; padding: 25px 18px 18px; background: linear-gradient(180deg, #fff, #fafbfd); box-shadow: 0 12px 45px #1d355308, 0 1px 3px #1d355305; scroll-margin-top: 25px; }
 .workflow-toolbar { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
 .workflow-eyebrow { display: flex; align-items: center; gap: 7px; font-size: 8px; font-weight: 600; letter-spacing: 1.45px; color: #6c7a92; }
