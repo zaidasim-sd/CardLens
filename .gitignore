@@ -39,3 +39,6 @@ artifacts/qa/
 *.traineddata*
 .vercel
 .env*
+!.env.example
+!.env.local.example
+!**/*.env.example
