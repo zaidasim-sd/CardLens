@@ -44,3 +44,6 @@ artifacts/qa/
 /output/documents/Lead71_*.docx
 /output/pdf/Lead71_*.docx
 /output/pdf/Lead71_*.pdf
+!.env.example
+!.env.local.example
+!**/*.env.example
